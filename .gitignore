@@ -4,3 +4,14 @@ work/
 __pycache__/
 *.pyc
 .DS_Store
+.venv/
+
+work/
+figures/output/
+reproduced/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+*.log
+dataverse_files/

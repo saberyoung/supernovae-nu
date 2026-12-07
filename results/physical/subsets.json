@@ -1,0 +1,225 @@
+{
+  "scope": "post-unblinding fixed subset diagnostics; no new MC; not a discovery search; not channel-specific emission limits",
+  "subsets": {
+    "all": {
+      "n": 241,
+      "q_obs_zero": 82,
+      "tests": {
+        "T_local": {
+          "obs": 2.0396643815301907,
+          "p": 0.5393460653934606,
+          "n_ge": 5393,
+          "n_null": 10000
+        },
+        "T_grad": {
+          "obs": 1.2972672044856755,
+          "p": 0.8523147685231477,
+          "n_ge": 8523,
+          "n_null": 10000
+        },
+        "T_subtype": {
+          "obs": -1.3402247139145547,
+          "p": 0.3257674232576742,
+          "n_ge": 3257,
+          "n_null": 10000
+        }
+      }
+    },
+    "ordinary_IIb_Ib_Ic_IcBL": {
+      "n": 201,
+      "q_obs_zero": 72,
+      "tests": {
+        "T_local": {
+          "obs": 2.0396643815301907,
+          "p": 0.47425257474252575,
+          "n_ge": 4742,
+          "n_null": 10000
+        },
+        "T_grad": {
+          "obs": 19.470563576315502,
+          "p": 0.09679032096790322,
+          "n_ge": 967,
+          "n_null": 10000
+        },
+        "T_subtype": {
+          "obs": -4.411869959123891,
+          "p": 0.6343365663433657,
+          "n_ge": 6343,
+          "n_null": 10000
+        }
+      }
+    },
+    "ordinary_IIb_Ib_Ic": {
+      "n": 167,
+      "q_obs_zero": 60,
+      "tests": {
+        "T_local": {
+          "obs": 2.166474581157901,
+          "p": 0.3491650834916508,
+          "n_ge": 3491,
+          "n_null": 10000
+        },
+        "T_grad": {
+          "obs": 17.482873041484968,
+          "p": 0.11728827117288271,
+          "n_ge": 1172,
+          "n_null": 10000
+        },
+        "T_subtype": {
+          "obs": -4.411869959123891,
+          "p": 0.41285871412858716,
+          "n_ge": 4128,
+          "n_null": 10000
+        }
+      }
+    },
+    "interaction_class_Ibn_Icn": {
+      "n": 13,
+      "q_obs_zero": 5,
+      "tests": {
+        "T_local": {
+          "obs": -0.25909305570668195,
+          "p": 0.296970302969703,
+          "n_ge": 2969,
+          "n_null": 10000
+        },
+        "T_grad": {
+          "obs": 13.992124082480212,
+          "p": 0.17588241175882413,
+          "n_ge": 1758,
+          "n_null": 10000
+        },
+        "T_subtype": {
+          "obs": -2.3919230968059546,
+          "p": 0.44945505449455053,
+          "n_ge": 4494,
+          "n_null": 10000
+        }
+      },
+      "caution": "k=10 includes 10/12 possible neighbors; subtype maximum includes Ibn only because Icn N=2; diagnostic, not evidence of local compactness."
+    },
+    "exclude_SLSN_I": {
+      "n": 214,
+      "q_obs_zero": 77,
+      "tests": {
+        "T_local": {
+          "obs": 2.0396643815301907,
+          "p": 0.4971502849715029,
+          "n_ge": 4971,
+          "n_null": 10000
+        },
+        "T_grad": {
+          "obs": 13.630375815227474,
+          "p": 0.20007999200079993,
+          "n_ge": 2000,
+          "n_null": 10000
+        },
+        "T_subtype": {
+          "obs": -2.3919230968059546,
+          "p": 0.5346465353464653,
+          "n_ge": 5346,
+          "n_null": 10000
+        }
+      }
+    },
+    "SLSN_I": {
+      "n": 27,
+      "q_obs_zero": 5,
+      "tests": {
+        "T_local": {
+          "obs": 0.15964608893930982,
+          "p": 0.48625137486251374,
+          "n_ge": 4862,
+          "n_null": 10000
+        },
+        "T_grad": {
+          "obs": 0.6200683136786667,
+          "p": 0.9275072492750724,
+          "n_ge": 9275,
+          "n_null": 10000
+        },
+        "T_subtype": {
+          "obs": -1.3402247139145547,
+          "p": 0.052894710528947106,
+          "n_ge": 528,
+          "n_null": 10000
+        }
+      }
+    }
+  },
+  "q_diagnostics": {
+    "calibration": {
+      "shape": [
+        2000,
+        241
+      ],
+      "dtype": "float64",
+      "nonfinite": 0,
+      "minimum": -5.283251017566293e-16,
+      "maximum": 24.276265370386675,
+      "n_negative": 86,
+      "n_negative_below_minus_1e_8": 0,
+      "n_zero": 174159,
+      "zero_fraction": 0.36132572614107883
+    },
+    "global": {
+      "shape": [
+        10000,
+        241
+      ],
+      "dtype": "float64",
+      "nonfinite": 0,
+      "minimum": -7.284478111525728e-16,
+      "maximum": 34.77738136378643,
+      "n_negative": 566,
+      "n_negative_below_minus_1e_8": 0,
+      "n_zero": 871743,
+      "zero_fraction": 0.36171908713692946
+    },
+    "observed": {
+      "shape": [
+        241
+      ],
+      "dtype": "float64",
+      "nonfinite": 0,
+      "minimum": 0.0,
+      "maximum": 10.954068196526364,
+      "n_negative": 0,
+      "n_negative_below_minus_1e_8": 0,
+      "n_zero": 82,
+      "zero_fraction": 0.34024896265560167
+    }
+  },
+  "negative_q_policy": "Original signed values preserved exactly; exact-zero and negative counts reported separately.",
+  "ties": {
+    "observed_n_zero": 82,
+    "observed_n": 241,
+    "calibration_zero_fraction": 0.36132572614107883,
+    "global_zero_fraction": 0.36171908713692946,
+    "observed_clipped_negative_count": 61,
+    "observed_zero_at_floor_count": 61,
+    "global_floor_fraction": 0.26015228215767633,
+    "global_mark_mean": -0.8672395765773013,
+    "global_mark_std": 1.9948525645728603
+  },
+  "primary_reproduction": {
+    "T_local": {
+      "obs": 2.0396643815301907,
+      "p": 0.5393460653934606,
+      "n_ge": 5393,
+      "n_null": 10000
+    },
+    "T_grad": {
+      "obs": 1.2972672044856755,
+      "p": 0.8523147685231477,
+      "n_ge": 8523,
+      "n_null": 10000
+    },
+    "T_subtype": {
+      "obs": -1.3402247139145547,
+      "p": 0.3257674232576742,
+      "n_ge": 3257,
+      "n_null": 10000
+    }
+  }
+}

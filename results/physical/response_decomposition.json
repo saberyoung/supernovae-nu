@@ -1,0 +1,14 @@
+{
+  "scope": "descriptive catalogue decomposition; not causal, not intrinsic emission",
+  "geometry_factor": 14.015542617576317,
+  "residual_response_factor": 1.264029280809031,
+  "geometric_mean_mu_ratio": 17.71605625504319,
+  "geometry_share_of_log_contrast": 0.9184878082986806,
+  "total_response_ratio": 14.66509591988906,
+  "common_distance_range_Mpc": [
+    96.1686603259572,
+    470.1351548427589
+  ],
+  "low_in_common_range": 38,
+  "high_in_common_range": 36
+}

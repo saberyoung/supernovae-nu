@@ -1,0 +1,15 @@
+{
+  "irfs/IC86_effectiveArea.csv": "d4eb0489931f0644889a9c16bd6fcd8d7789d778b813940b5972a9c0bdb8fd0a",
+  "irfs/IC86_smearing.csv": "ba0ca39de734f2a561da0a5357c0370146ebe21ac59486d9995cdfd16f08d90d",
+  "uptime/IC86_IX_exp.csv": "934d7f7822af088919847f253ee20837ae9a9732148a820eeee7ebb5b48f1e34",
+  "uptime/IC86_X_exp.csv": "1363e6967a97e13f68f0d1f38117dc192bcbf5eba2bc3e6423e260589f364c78",
+  "uptime/IC86_XI_exp.csv": "f56317ad87b4c40ed277ede2c5b7281ec830a76a740a418b309a328b2f506285",
+  "uptime/IC86_III_exp.csv": "e879c4643aa4eb0b3292349c199770a62674fac27ec06a9258f6c977a72c27e7",
+  "uptime/IC86_II_exp.csv": "bd685a6cc297f09ac52171f6cee195739c89823e9b3c1712b2b076ce41e5cd48",
+  "uptime/IC86_VI_exp.csv": "01fa2be27ecfed9f811ee2666ac4973aa76e996e6a032c6bf5a0e980ae0b11f1",
+  "uptime/IC86_I_exp.csv": "9cd1efb06ba1a150ba5b6ba1571f934d44982070384bc908bd2995826ffca4fe",
+  "uptime/IC86_IV_exp.csv": "b22b55e9e22fcb94d8f6bd4f097280b0ed5f99e1f1f283704a22b0926a0ade55",
+  "uptime/IC86_VIII_exp.csv": "daa1bc6e55b8cc11626ca10e3ee0797962378fdf182c4f3d9accc96dd859399a",
+  "uptime/IC86_V_exp.csv": "329123557f158407b7640b9bc4fef155c93771d49a433b6cac52c1180bdeb4c7",
+  "uptime/IC86_VII_exp.csv": "e261fff2f6d0886a8305a948ba30931f7b9b3fba63dd7384acfe0e8c55f414d0"
+}

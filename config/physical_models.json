@@ -1,0 +1,57 @@
+{
+  "catalog_sha256": "7b6a77d51e529c526a69233db2ce58d419a57acb203baba1d2a2f9bb14b492be",
+  "spectrum_index": 2,
+  "source_frame_band_GeV": [
+    1000,
+    100000
+  ],
+  "search_width_days": 30,
+  "energy_grid_1e48_erg": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    50
+  ],
+  "schedule": {
+    "null-pilot": [
+      920000,
+      200
+    ],
+    "null": [
+      920300,
+      800
+    ],
+    "matched": [
+      920200,
+      24
+    ],
+    "population": [
+      920200,
+      12
+    ],
+    "timing": [
+      920200,
+      24
+    ],
+    "energy": [
+      921100,
+      100
+    ],
+    "custom": [
+      930000,
+      10
+    ]
+  },
+  "population_null_excluded_seeds": [
+    920200,
+    920300
+  ],
+  "rng_tags": {
+    "matched": 626001,
+    "population": 626101,
+    "timing": 627001,
+    "energy": 826041
+  }
+}
